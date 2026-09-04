@@ -4,7 +4,7 @@ IntelliTel is a Python-based application designed to extract important informati
 
 The application uses **Streamlit** for its web interface, **pdfplumber** for PDF text extraction, and **regular expressions** to identify invoice details such as GST numbers, account numbers, billing periods, billing amounts, and payment due dates.
 
-This project was developed as part of my **AI Internship** at **AIT Internet Services Pvt Ltd**. It provided hands-on experience in Python, PDF data extraction, regular expressions, and Excel automation.
+This project was developed as part of my **AI Internship** at **Orient Technologies Limited**. It provided hands-on experience in Python, PDF data extraction, regular expressions, and Excel automation.
 
 ---
 
